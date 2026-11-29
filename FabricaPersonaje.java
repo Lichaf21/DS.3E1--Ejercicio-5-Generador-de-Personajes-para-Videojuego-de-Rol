@@ -1,0 +1,1 @@
+public abstract class FabricaPersonaje { protected abstract Personaje crearPersonaje(); public final Personaje crear() { Personaje p = crearPersonaje(); if (p == null) throw new IllegalStateException("Personaje nulo"); return p; } }
